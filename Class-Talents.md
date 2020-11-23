@@ -21,11 +21,10 @@ powerful talents.
 
 ## Class Talents
 
----------------------------------------------------------------------------
+|------------------------|--------------------------|---------------------|
 | Apprentice (Class)     | Ritual Caster (Class)    | Any levels in Class |  
 | Magic Initiate (Class) | Ritual Collector (Class) |                     |
 |                           Adept (Class)                                 |
---------------------------------------------------------------------------- 
 
 ### Apprentice
 
