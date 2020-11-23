@@ -25,7 +25,7 @@ powerful talents.
 |------------------------|--------------------------|---------------------|
 | Apprentice (Class)     | Ritual Caster (Class)    | Any levels in Class |  
 | Magic Initiate (Class) | Ritual Collector (Class) |                     |
-|       Adept (Class)    | Adept (Class)            | Adept (Class)       |
+| Adept (Class)          | Adept (Class)            | Adept (Class)       |
 
 
 ### Apprentice
@@ -37,29 +37,16 @@ You learn a cantrip of your choice from that class’s spell list.
 Your spellcasting ability for the chosen cantrip is the same as
 that of the chosen class.
 
-Additionally, you learn an additional ability, depending on your class:
+Additionally, you learn to use the appropriate type of spellcasting focus for that class:
 
-| Class     |     |
+| Class     | Focus    |
 | ---       | --- |
-| Artificer | Proficiency with one type of artisan's tools, and can use them as a spellcasting focus 	|
-| Bard      | Proficiency with one musical instrument, and can use them as a spellcasting focus      	|
-| Cleric    | You can use holy symbol as a spellcasting focus.						|
-| Druid     | You learn Druidic. You use druidic focus as spellcasting focus.				|
-| Sorcerer  | |
-| Warlock   | |
-| Wizard    | |
+| Artificer | Artisan's tools (gain proficiency in one set) |
+| Bard      | Musical instrument (gain proficiency in one set) |
+| Cleric    | Holy Symbol |
+| Druid     | Druidic focus (gain proficiency in Druidic) |
 
-
-### Adept (Class)
-
-You have begun to master some of the aspects of your chosen class. You gain the
-benefit of the one of its abilities.
-
-
-- You gain proficiency with one type of artisan’s tools of your choice, and you
-  can use that type of tool as a spellcasting focus.
-
-#### Adept (Artificer)
+### Adept (Artificer)
 
 You’ve learned some of an artificer’s inventiveness. You gain knowledge of one
 infusion option of your choice from artificier class. If the infusion has a
@@ -68,28 +55,28 @@ artificer who meets the prerequisite.
 
 Whenever you gain a level, you can replace the infusion with another one from the artificier class.
 
-#### Adept (Bard)
+### Adept (Bard)
 
 You have studied the power of words, and can use them to encourage others. If
 you already have Bardic Inspiration dice, you gain 1 more: otherwise you gain
 the 1st level Bardic Inspiration class ability.
 
-#### Adept (Cleric)
+### Adept (Cleric)
 
-You have dedicated your time to purusing your deity. If you have the Channel
-Divinity class feature, you gain one additional use. Otherwise, you gain 1 use
-of Channel Divinity: Turn Undead, along with Destroy Undead feature, but with
-your effective Cleric level being 1/2 of your character level. You regain all
-expended uses when you finish a short rest.
+You have dedicated your time to pursuing your relationship with your deity. If
+you have the Channel Divinity class feature, you gain one additional use.
+Otherwise, you gain 1 use of Channel Divinity: Turn Undead, along with Destroy
+Undead feature, but with your effective Cleric level being 1/2 of your
+character level. You regain all expended uses when you finish a short rest.
 
-#### Adept (Druid)
+### Adept (Druid)
 
 Your dedication to protecting and studying nature has granted you magical
 power. If you can already use Wild Shape, you gain one more use. Otherwise you
 gain one use of the Wild Shape ability, as per a 2nd level druid. You regain
 all expended uses when you finish a short rest.
 
-#### Adept (Sorcerer)
+### Adept (Sorcerer)
 
 You’ve learned how to exert your will on your spells to alter how they function:
 
@@ -104,7 +91,7 @@ You’ve learned how to exert your will on your spells to alter how they functio
 
 You can earn this Talent twice.
 
-#### Adept (Warlock)
+### Adept (Warlock)
 
 This talent cost 2 Talent points.
 
@@ -116,4 +103,9 @@ only if you’re a warlock who meets the prerequisite.
 Whenever you gain a level, you can replace the invocation with another one from
 the warlock class.
 
-#### Adept (Wizard)
+### Adept (Wizard)
+
+You have poured over dusty tomes and started to unlock their mysteries. If you
+already have Arcane Recovery, the combined spellslot level you can recover is
+increased by one. Otherwise, you gain the Arcane Recovery feature, with your
+wizard level being half your current character level.
