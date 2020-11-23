@@ -21,9 +21,11 @@ powerful talents.
 
 ## Class Talents
 
+---------------------------------------------------------------------------
 | Apprentice (Class)     | Ritual Caster (Class)    | Any levels in Class |  
 | Magic Initiate (Class) | Ritual Collector (Class) |                     |
-|                           Adept (Class)                                 | 
+|                           Adept (Class)                                 |
+--------------------------------------------------------------------------- 
 
 ### Apprentice
 
@@ -37,7 +39,7 @@ that of the chosen class.
 Additionally, you learn an additional ability, depending on your class:
 
 | Artificer | Proficiency with one type of artisan's tools, and can use them as a spellcasting focus |
-| Bard      | Proficiency with one musical instrument, and can use them as a spellcasting focus |
+| Bard      | Proficiency with one musical instrument, and can use them as a spellcasting focus      |
 | Cleric    | You can use holy symbol as a spellcasting focus
 | Druid     | You learn Druidic. You use druidic focus as spellcasting focus.
 | Sorcerer  | 
