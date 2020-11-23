@@ -53,7 +53,8 @@ infusion option of your choice from artificier class. If the infusion has a
 prerequisite of any kind, you can choose that infusion only if you’re an
 artificer who meets the prerequisite.
 
-Whenever you gain a level, you can replace the infusion with another one from the artificier class.
+Whenever you gain a level in a non-artificer class, you can replace the
+infusion with another one from the artificier class.
 
 ### Adept (Bard)
 
@@ -66,7 +67,7 @@ the 1st level Bardic Inspiration class ability.
 You have dedicated your time to pursuing your relationship with your deity. If
 you have the Channel Divinity class feature, you gain one additional use.
 Otherwise, you gain 1 use of Channel Divinity: Turn Undead, along with Destroy
-Undead feature, but with your effective Cleric level being 1/2 of your
+Undead feature, but with your Cleric level being calculated as half of your
 character level. You regain all expended uses when you finish a short rest.
 
 ### Adept (Druid)
@@ -93,8 +94,6 @@ You can earn this Talent twice.
 
 ### Adept (Warlock)
 
-This talent cost 2 Talent points.
-
 Studying occult lore, you have unlocked eldritch power within yourself: you
 learn one Eldritch Invocation option of your choice from the warlock class. If
 the invocation has a prerequisite of any kind, you can choose that invocation
@@ -103,9 +102,13 @@ only if you’re a warlock who meets the prerequisite.
 Whenever you gain a level, you can replace the invocation with another one from
 the warlock class.
 
+Note - options include: Armor of Shadows, Beast Speech, Beguiling Influence
+Devil’s Sight, Eldritch Mind, Eldritch Sight, Eyes of the Rune Keeper, Fiendish
+Vigor, Mask of Many Faces, Misty Visions, Thief of Five Fates.
+	
 ### Adept (Wizard)
 
 You have poured over dusty tomes and started to unlock their mysteries. If you
-already have Arcane Recovery, the combined spellslot level you can recover is
+already have Arcane Recovery, the combined spell slot level you can recover is
 increased by one. Otherwise, you gain the Arcane Recovery feature, with your
-wizard level being half your current character level.
+wizard level being calculated as half your character level.
