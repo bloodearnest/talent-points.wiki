@@ -1,6 +1,6 @@
 # Origin Talents
 
-
+Adapted from the racial feats in Xanathar's Guide To Everything
 
 ## Bountiful Luck
 
@@ -46,7 +46,7 @@ which you can use to make unarmed strikes. If you hit with them, you deal
 slashing damage equal to 1d4 + your Strength modifier, instead of the normal
 bludgeoning damage for an unarmed strike.
 
-## Drow High Magic 1
+## Drow Magic (1)
 
 Prerequisite: Elf (drow)
 
@@ -54,9 +54,9 @@ You learn more of the magic typical of dark elves. You learn the detect magic
 spell and can cast it at will, without expending a spell slot. Charisma is your
 spell casting ability for this spell.
 
-## Drow High Magic 2
+## Drow High Magic (2)
 
-Prerequisite: Drow High Magic 1
+Prerequisite: Drow Magic
 
 You learn levitate and dispel magic, each of which you can cast once without
 expending a spell slot. You regain the ability to cast those two spells in this
@@ -101,6 +101,8 @@ so again until you finish a short or long rest.
 
 ## Fey Teleportation
 
+Note: this is similar to Fey Touched talents, but included for completeness
+
 Prerequisite: Elf (high)
 
 Your study of high elven lore has unlocked fey power that few other elves
@@ -113,6 +115,7 @@ You learn to speak, read, and write Sylvan.
 You learn the misty step spell and can cast it once without expending a spell
 slot. You regain the ability to cast it in this way when you finish a short or
 long rest. Intelligence is your spellcasting ability for this spell.  
+
 
 ## Flames of Phlegethos
 
@@ -152,7 +155,9 @@ until you finish a short or long rest.  Immediately after you use your
 Relentless Endurance trait, you can use your reaction to make one weapon
 attack.
 
-## Prodigy 1
+## Prodigy
+
+### Prodigy (1)
 
 Prerequisite: Half-elf, half-orc, or human
 
@@ -161,9 +166,11 @@ You have a knack for learning new things. You gain the following benefits:
 You gain one skill proficiency of your choice, one tool proficiency of your
 choice, and fluency in one language of your choice.
 
-## Prodigy 2
+### Gifted (2)
 
-Prerequisite: Prodigy 1
+Note: this is the same as Skill Expert from Tashas, but included here for completeness
+
+Prerequisite: Prodigy
 
 Choose one skill in which you have proficiency. You gain expertise with that
 skill, which means your proficiency bonus is doubled for any ability check you
@@ -192,7 +199,9 @@ You gain proficiency in the Acrobatics or Athletics skill (your choice).
 You have advantage on any Strength (Athletics) or Dexterity (Acrobatics) check
 you make to escape from being grappled.  
 
-## Wood Elf Magic 1
+## Wood Elf Magic
+
+## Natural Magic (1)
 
 Prerequisite: Elf (wood)
 
@@ -202,9 +211,9 @@ longstrider spell, which you can cast once without expending a spell slot. You
 regain the ability to cast this spell in this way when you finish a long rest.
 Wisdom is your spellcasting ability for these spells.
 
-## Wood Elf Magic 1
+## Natural Stealth (2)
 
-Prerequisite: Wood Elf Magic 2
+Prerequisite: Natural Magic
 
 You learn the pass without trace spell, which you can cast once without
 expending a spell slot. You regain the ability to cast this spell in this way

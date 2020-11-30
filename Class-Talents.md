@@ -17,7 +17,7 @@ inspired by Pathfinder 2.0's multiclass mechanisms.
 
 ## Artificer
 
-### Artificier Adept 1
+### Artificier Initiate (1)
 
 You’ve learned some of an artificer’s inventiveness.
 
@@ -29,7 +29,7 @@ You learn the Replicate Magic Item infusion from the artificier list, at 2nd lev
 You can imbue this specific infusion on a single item. This is in addition to
 any other infusions you may already have.
 
-### Artificier Adept 2
+### Artificier Adept (2)
 
 You gain one Infusions Known option of your choice from artificier class, and
 can imbue it on a single item. If the infusion has a prerequisite of any kind,
@@ -41,7 +41,7 @@ the artificier class that you meet the artificier prequisites for.
 
 ## Bard
 
-### Bard 1
+### Musical Initiate (1)
 
 You have studied the power of words, and can use them to encourage others.
 
@@ -50,21 +50,20 @@ can use that instrument as a spellcasting focus for any spell you cast that
 uses Charisma as its spellcasting ability.
 
 If you already have Bardic Inspiration dice, you gain 1 more. Otherwise you
-gain 2 Bardic Inspiration dice. These are d6s, and you regain any expended uses
-when you finish a long rest.
+gain 2 Bardic Inspiration dice, as per the bard class. These are d6s, and you
+regain any expended uses when you finish a long rest.
 
-### Bard 2
+### Musical Maestro (2)
 
+You gain another Bardic Inspriation die. You regain any expended uses when you
+finish a short rest.
 
-You gain another bardic Inspriation die, and you regain any expended uses
-when you finish a short rest.
-
-Question: too good for Bards?
+Balance question: I think maybe +2 BI die to a Bard too good?
 
 
 ## Cleric 
 
-### Cleric 1
+### Divine Initiate (1)
 
 You have dedicated your time to pursuing your relationship with your deity. 
 
@@ -75,7 +74,7 @@ If you have the Channel Divinity class feature, you gain one additional use.
 Otherwise, you gain 1 use of Channel Divinity: Turn Undead, and you regain any
 expended uses when you finish a long rest.
 
-### Cleric 2
+### Divine Adept (2)
 
 If you already have the Destroy Undead ability, your cleric level counts as 2
 levels higher for determining the CR of creatures destroyed. Otherwise, you
@@ -86,7 +85,7 @@ expended Channel Divinity uses when you finish a short rest.
 
 ## Druid
 
-### Druid 1
+### Natural Initiate (1)
 
 Your dedication to protecting and studying nature has granted you magical
 power. 
@@ -99,14 +98,15 @@ one use of the Wild Shape ability, as if you were a 2nd level druid. You regain
 all expended uses when you finish a long rest.
 
 
-### Druid 2
+### Natural Adept (2)
 
 Your wild shape power grows. You can now maintain your wild shape for twice as long.
 Additionally, you now regain all expended uses of wild shape on a short rest.
 
+
 ## Sorcerer
 
-### Metamagic Adept
+### Metamagic Initiate (1)
 
 You’ve learned how to exert your will on your spells to alter how they function:
 
@@ -119,11 +119,14 @@ You’ve learned how to exert your will on your spells to alter how they functio
    any sorcery points you have from another source but can be used only on
    Metamagic). You regain all spent sorcery points when you finish a long rest.
 
-You can take this Talent twice, chosing a different metamagic the second time.
+### Metamagic Adept (2)
+
+You gain another Metamagic option and an additional sorcery point.
+
 
 ## Warlock
 
-### Eldritch Student
+### Eldritch Initiate
 
 Studying occult lore, you have unlocked eldritch power within yourself: you
 learn one Eldritch Invocation option from the list below. 
@@ -148,13 +151,13 @@ the warlock class.
 
 ## Wizard
 
-### Wizard 1
+### Arcane Initiate (1)
 
 You have poured over dusty tomes and started to unlock their mysteries. If you
 already have Arcane Recovery, you can increase the number of spell slot levels
 you regain by 1. Otherwise, you gain the Arcane Recovery feature, with your
 wizard level being calculated as half your character level.
 
-### Wizard 2
+### Arcane Adept (2)
 
 The number of spells slots recovered by Arcane Recovery increases by 1.
