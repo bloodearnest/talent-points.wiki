@@ -1,6 +1,8 @@
 # Origin Talents
 
-Adapted from the racial feats in Xanathar's Guide To Everything
+Adapted from the racial feats in Xanathar's Guide To Everything. Most of them
+were half-feats, so the talent point was simply the other half of the feat.
+Others were full feats, and needed spliting into 2 Talents.
 
 ## Bountiful Luck
 
@@ -46,7 +48,9 @@ which you can use to make unarmed strikes. If you hit with them, you deal
 slashing damage equal to 1d4 + your Strength modifier, instead of the normal
 bludgeoning damage for an unarmed strike.
 
-## Drow Magic (1)
+## Drow High Magic
+
+### Drow Magic (1)
 
 Prerequisite: Elf (drow)
 
@@ -54,7 +58,7 @@ You learn more of the magic typical of dark elves. You learn the detect magic
 spell and can cast it at will, without expending a spell slot. Charisma is your
 spell casting ability for this spell.
 
-## Drow High Magic (2)
+### Drow High Magic (2)
 
 Prerequisite: Drow Magic
 
@@ -101,7 +105,7 @@ so again until you finish a short or long rest.
 
 ## Fey Teleportation
 
-Note: this is similar to Fey Touched talents, but included for completeness
+*Note: this is similar to Fey Touched talents, but included for completeness*
 
 Prerequisite: Elf (high)
 
@@ -168,7 +172,7 @@ choice, and fluency in one language of your choice.
 
 ### Gifted (2)
 
-Note: this is the same as Skill Expert from Tashas, but included here for completeness
+*Note: this is the same as Skill Expert from Tashas, but included here for completeness*
 
 Prerequisite: Prodigy
 
@@ -201,7 +205,7 @@ you make to escape from being grappled.
 
 ## Wood Elf Magic
 
-## Natural Magic (1)
+### Natural Magic (1)
 
 Prerequisite: Elf (wood)
 
@@ -211,7 +215,7 @@ longstrider spell, which you can cast once without expending a spell slot. You
 regain the ability to cast this spell in this way when you finish a long rest.
 Wisdom is your spellcasting ability for these spells.
 
-## Natural Stealth (2)
+### Natural Stealth (2)
 
 Prerequisite: Natural Magic
 

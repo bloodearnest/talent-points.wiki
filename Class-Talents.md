@@ -58,7 +58,7 @@ regain any expended uses when you finish a long rest.
 You gain another Bardic Inspriation die. You regain any expended uses when you
 finish a short rest.
 
-Balance question: I think maybe +2 BI die to a Bard too good?
+*Balance question: I think maybe +2 BI die to a Bard too good?*
 
 
 ## Cleric 
