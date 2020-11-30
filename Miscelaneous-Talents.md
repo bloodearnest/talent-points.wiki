@@ -75,6 +75,14 @@ Your martial training has helped you develop a particular style of fighting.
 
 As a result, you learn one Fighting Style option from the following list:
 
+Blind Fighting
+Great Weapon Fighting
+Interception
+Superior Technique
+Protection
+Thrown Weapon Fighting
+Unarmed Fighting
+
 If you already have a style, the one you choose must be different.
 
 ### Practiced Fighter (2)
